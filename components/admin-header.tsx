@@ -23,7 +23,7 @@ export function AdminHeader() {
     { href: "/admin/rates", label: "Rates" },
     { href: "/admin/bids", label: "Bids" },
     { href: "/admin/reports", label: "Reports" },
-    { href: "/admin/pos", label: "Purchase Orders" },
+    { href: "/admin/pos", label: "Order Confirmation Sheets" },
   ]
 
   return (

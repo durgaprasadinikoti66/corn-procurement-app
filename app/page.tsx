@@ -39,8 +39,8 @@ export default function LandingPage() {
             Streamline Your Corn Procurement
           </h1>
           <p className="text-lg md:text-xl text-muted-foreground text-balance max-w-2xl">
-            Join Sanstar's digital procurement platform. View daily rates, submit bids, and receive purchase orders
-            instantly.
+            Join Sanstar's digital procurement platform. View daily rates, submit bids, and receive order confirmation
+            sheets instantly.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 mt-4">
             <Link href="/register">
@@ -96,8 +96,8 @@ export default function LandingPage() {
               <div className="w-12 h-12 rounded-lg bg-accent/20 flex items-center justify-center mb-4">
                 <FileText className="w-6 h-6 text-accent-foreground" />
               </div>
-              <CardTitle>Digital POs</CardTitle>
-              <CardDescription>Download purchase orders instantly from the app</CardDescription>
+              <CardTitle>Digital Orders</CardTitle>
+              <CardDescription>Download order confirmation sheets instantly from the app</CardDescription>
             </CardHeader>
           </Card>
         </div>
@@ -149,7 +149,7 @@ export default function LandingPage() {
               <div>
                 <h3 className="font-semibold text-lg mb-1">Receive Confirmation</h3>
                 <p className="text-muted-foreground">
-                  Get notified about bid acceptance and download your purchase order
+                  Get notified about bid acceptance and download your order confirmation sheet
                 </p>
               </div>
             </div>

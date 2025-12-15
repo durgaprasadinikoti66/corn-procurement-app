@@ -4,7 +4,7 @@ import { Download, MapPin, Calendar } from "lucide-react"
 
 const orders = [
   {
-    id: "PO-2025-001234",
+    id: "OCS-2025-001234",
     date: "Dec 15, 2025",
     quantity: 45,
     rate: 2450,
@@ -13,7 +13,7 @@ const orders = [
     deliveryDate: "Dec 18, 2025",
   },
   {
-    id: "PO-2025-001198",
+    id: "OCS-2025-001198",
     date: "Dec 14, 2025",
     quantity: 50,
     rate: 2440,
@@ -22,7 +22,7 @@ const orders = [
     deliveryDate: "Dec 17, 2025",
   },
   {
-    id: "PO-2025-001165",
+    id: "OCS-2025-001165",
     date: "Dec 13, 2025",
     quantity: 30,
     rate: 2440,

@@ -33,8 +33,8 @@ export function AdminQuickActions() {
       bgColor: "bg-warning/10",
     },
     {
-      title: "Generate PO",
-      description: "Create purchase orders for approved bids",
+      title: "Generate OCS",
+      description: "Create order confirmation sheets for approved bids",
       icon: Plus,
       href: "/admin/pos",
       color: "text-success",

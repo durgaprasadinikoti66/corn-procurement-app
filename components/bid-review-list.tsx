@@ -205,7 +205,7 @@ export function BidReviewList() {
             {bid.status === "approved" && (
               <div className="flex items-center gap-2 text-success">
                 <CheckCircle2 className="w-4 h-4" />
-                <span className="text-sm font-medium">Bid approved - Ready for PO generation</span>
+                <span className="text-sm font-medium">Bid approved - Ready for OCS generation</span>
               </div>
             )}
 
